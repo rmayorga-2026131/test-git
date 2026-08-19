@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 HOLA DESDE RAMA KIMBERLY
+=======
+hola desde rama master
+>>>>>>> 3abb17f (fix: se escribio saludo en master Texto.txt)
